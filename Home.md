@@ -1,0 +1,2 @@
+Welcome to the mincraft-for-snes-no-super-fx-1- wiki!
+this is only a representation of how it can look in windows/pc/linux not run on snes while snes is technically capable by hardware wise it is due to architecture once i pass my year i will make this for snes or maybe gba and gbc too! thats all for now
